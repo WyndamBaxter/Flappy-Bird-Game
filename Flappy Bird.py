@@ -1,6 +1,5 @@
-'''
-Jogo Flappy Bird em Python
-'''
+#Jogo Flappy Bird em Python
+
 import pygame
 import random
 
